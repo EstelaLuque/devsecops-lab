@@ -1,0 +1,6 @@
+# CVEs sin parche disponible en perl-base (dependencia del sistema base python:3.11-slim)
+# Revisar nuevamente cuando el proveedor libere una version corregida
+CVE-2026-13221
+CVE-2026-42496
+CVE-2026-57433
+CVE-2026-8376

@@ -116,6 +116,7 @@ jobs:
         with:
           image-ref: ${{ steps.meta.outputs.tags }}
           severity: 'CRITICAL'
+          trivyignores: '.trivyignore'
           exit-code: '1'
 
       - name: Publicar Imagen en GHCR
